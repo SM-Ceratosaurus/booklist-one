@@ -1,0 +1,145 @@
+	* {
+		box-sizing: border-box;
+		margin: 0;
+		padding: 0;
+		font-family: Arial, sans-serif;
+    }
+
+    body {
+		background: #3757B8;
+		padding: 30px;
+		color: #333;
+    }
+
+    h1 {
+		text-align: center;
+		margin-bottom: 25px;
+		color: white;
+    }
+
+    label {
+		display: block;
+		margin-bottom: 6px;
+		font-weight: bold;
+    }
+
+    input, textarea, select {
+		width: 100%;
+		padding: 10px;
+		border: 1px solid #ccc;
+		border-radius: 6px;
+		font-size: 14px;
+		background-color: #C3E7E8;
+    }
+
+    textarea {
+		resize: vertical;
+		min-height: 80px;
+    }
+
+    button {
+		width: 100%;
+		padding: 12px;
+		border: none;
+		background: #2d89ef;
+		color: white;
+		font-size: 15px;
+		border-radius: 6px;
+		cursor: pointer;
+		transition: 0.3s;
+    }
+
+    button:hover {
+		background: #1f6fd1;
+    }
+	
+	/* Book Table Log */
+
+    .book-table {
+		background-color: #C3E7E8;
+		width: 100%;
+		border-collapse: collapse;
+    }
+
+    .book-table th, .book-table td {
+		padding: 12px;
+		border-bottom: 1px solid #ddd;
+		text-align: left;
+		vertical-align: top;
+    }
+
+    .book-table th {
+		background: #2D89EF;
+    }
+
+    .status {
+		padding: 5px 10px;
+		border-radius: 20px;
+		color: white;
+		font-size: 12px;
+		font-weight: bold;
+		display: inline-block;
+    }
+	
+    .container {
+		max-width: 1200px;
+		margin: auto;
+    }
+	
+    .app-grid {
+		display: grid;
+		grid-template-columns: 350px 1fr;
+		gap: 20px;
+    }
+
+    .card {
+		background: #4E98B5;
+		border-radius: 10px;
+		padding: 20px;
+		box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+		box-shadow: 10px 10px;
+    }
+
+    .form-group {
+		margin-bottom: 15px;
+    }
+
+	/* Badge text highlights for book reading status (3) */
+    .completed {
+		background: #27ae60;
+    }
+
+    .planned {
+		background: #8e44ad;
+    }
+	
+	.reading {
+		background: #f39c12;
+    }
+
+	/* button to delete books */
+    .delete-btn {
+		background: #e74c3c;
+		padding: 8px 12px;
+		border-radius: 5px;
+		border: none;
+		color: white;
+		cursor: pointer;
+    }
+
+    .delete-btn:hover {
+		background: #c0392b;
+    }
+
+	/* empty message box. no books. */
+    .empty-message {
+		text-align: center;
+		padding: 30px;
+		color: #777;
+    }
+
+    @media(max-width: 900px) {
+		.app-grid {
+			grid-template-columns: 1fr;
+		}
+    }

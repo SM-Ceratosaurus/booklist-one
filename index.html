@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book List Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+<body>
+
+  <div class="container">
+    <h1>Book List Tracker</h1>
+
+    <div class="app-grid">
+
+		<!-- FORM -->
+		<!-- This is the box to input new books into the list -->
+		<div class="card">
+        <form id="bookForm">
+
+        <div class="form-group">
+			<label for="title">Book Title</label>
+			<input type="text" id="title" required />
+        </div>
+
+        <div class="form-group">
+			<label for="author">Author</label>
+			<input type="text" id="author" required />
+        </div>
+
+        <div class="form-group">
+			<label for="dateAdded">Date Added</label>
+			<input type="date" id="dateAdded" required />
+        </div>
+
+        <div class="form-group">
+			<label for="status">Reading Status</label>
+            <select id="status" required>
+              <option value="Planned">Planned</option>
+              <option value="Reading">Reading</option>
+              <option value="Completed">Completed</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="notes">Notes</label>
+            <textarea id="notes"></textarea>
+        </div>
+
+        <button type="submit">Add Book</button>
+        </form>
+    </div>
+
+		<!-- -->
+		<!-- BOOK LIST TABLE -->
+		<div class="card">
+        <table class="book-table">
+			<thead>
+            <tr>
+				<th>ID</th>
+				<th>Title</th>
+				<th>Author</th>
+				<th>Date</th>
+				<th>Status</th>
+				<th>Notes</th>
+				<th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="bookList"></tbody>
+        </table>
+
+        <div id="emptyMessage" class="empty-message">
+          No books added yet.
+        </div>
+    </div>
+
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
